@@ -6,7 +6,7 @@
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import {getAuth,onAuthStateChanged,signInWithEmailAndPassword,signOut} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
 import {getFirestore,doc,onSnapshot,setDoc,updateDoc,getDoc,runTransaction} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
-const config={apiKey:"AIzaSyBZfWL22taM4hfYEscKY_IOoAaq5B_IIgc",authDomain:"family-chore-board-ed23e.firebaseapp.com",projectId:"family-chore-board-ed23e",appId:"1:367959119165:web:b74a3331d4e001b5dfe154"};
+const config={apiKey:"AIzaSyBZfWl22taM4hfYEscKY_IOoAaq5B_IIgc",authDomain:"family-chore-board-ed23e.firebaseapp.com",projectId:"family-chore-board-ed23e",appId:"1:367959119165:web:b74a3331d4e001b5dfe154"};
 const app=initializeApp(config),auth=getAuth(app),db=getFirestore(app),family=doc(db,'family','settings');
 const $=id=>document.getElementById(id);let children=[],selected='',checks={},date='',unsubs=[],dayUnsub=null,ready=false;
 const today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
